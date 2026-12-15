@@ -1,0 +1,47 @@
+{
+  "username": "vishal0316",
+  "name": "Vishal Rajput",
+  "accent": "#2ee66b",
+  "roles": [
+    "Full stack developer",
+    "Gen AI",
+    "New Delhi"
+  ],
+  "chips": [
+    "React & SvelteKit",
+    "Node.js",
+    "Gemini API",
+    "@DFC"
+  ],
+  "headlines": [
+    "I ship production web apps, end to end.",
+    "Gemini-powered report cards and analytics.",
+    "React, SvelteKit, Node, MongoDB, Docker."
+  ],
+  "about": "Full stack developer at Dnyandeep Foundation Centre since Oct 2024. I build exam platforms, REST APIs and Gemini-powered student reports with React, SvelteKit, Node.js and MongoDB, deployed on Firebase, Cloud Run and AWS.",
+  "now": "shipping an exam platform and Gemini-powered reports at DFC.",
+  "links": [],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "Quickflow-URLshortner",
+      "description": "URL shortener with a QR designer, click analytics and per-link controls.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    }
+  ],
+  "tools": [
+    "js",
+    "ts",
+    "react",
+    "svelte",
+    "nodejs",
+    "express",
+    "mongodb",
+    "postgres",
+    "docker",
+    "firebase",
+    "gcp",
+    "aws"
+  ]
+}
